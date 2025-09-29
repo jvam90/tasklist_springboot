@@ -1,0 +1,30 @@
+GET http://localhost:8080/task-lists
+
+###
+
+POST http://localhost:8080/task-lists
+Content-Type: application/json
+
+{
+    "title": "tasklist 1",
+    "description": "just a bunch of tasks"
+}
+
+###
+GET http://localhost:8080/task-lists/6438c855-3f45-4863-9b20-add67094f992
+
+###
+
+PUT http://localhost:8080/task-lists/6438c855-3f45-4863-9b20-add67094f992
+Content-Type: application/json
+
+{
+    "id": "6438c855-3f45-4863-9b20-add67094f992",
+    "title": "tasklist 1 updated",
+    "description": "just a bunch of tasks updated"
+}
+
+###
+
+DELETE http://localhost:8080/task-lists/6438c855-3f45-4863-9b20-add67094f992
+ 
